@@ -1,0 +1,24 @@
+{
+  "name": "pay-mex-kiilonova",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BITINVESTMENT x KIILONOVA x PAY MEX · Autonomous Finance & Trade Venture Studio (propuesta de colaboración, demo)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "test": "node --test src/lib/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9"
+  }
+}
